@@ -10,4 +10,9 @@ void main() {
 	c = pow(4,j); // pow(x,y) : xy의 값
 	printf("abs(-5) = %d \n", abs(i)); // abs: x의 절댓값
 	printf("ceil(12.34) = %d \n", a);
+	printf("cos(10) = %f \n", cos(10)); //  cos(x) : x의 cosine값
+	printf("exp(2) = %f \n", exp(j)); // exp(x) : x의 최소값
+	printf("floor(12.34) = %d \n", b);
+	printf("sqrt(2) = %d \n", sqrt(j)); // sqrt(x) : x의 제곱근값
+	printf("pow(4,2) = %d \n", c);
 }
